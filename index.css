@@ -1,0 +1,94 @@
+.container{
+    background-color:#F4FBFF;
+    min-height: 100vh;
+    padding: 36px;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.header-text{
+    font-size: 32px;
+    font-weight: 600;
+    font-family: KoHo sans-serif;
+    color: #1488CC;
+}
+
+.cardcontainer{
+    background-color: #FFFFFF;
+    padding: 118px 24px;
+    margin-top: 28px;
+    box-shadow: 0px 30px 50px 0px #13173D14;
+    display: flex;
+    flex-direction: row;
+    gap:20px;
+    flex-wrap: wrap;
+}
+
+
+footer{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-self: baseline;
+    bottom: 0;
+    width: 100%;
+}
+
+.row{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+.Aquacard, .aquamarinecard{
+    background-color: aquamarine;
+    padding: 24px;
+    max-width: 437px;
+}
+.aquamarinecard{
+    background-color: aqua;
+}
+.Aqualine, .aquamarineline{
+    background-color: #208597;
+    width: 3px;
+    height: 3.5rem;
+}
+.aquamarineline{
+    background-color: #7965C0;
+}
+.card-icons{
+    background-color: black;
+    border-radius: 50px;
+    margin-top: 57px;
+    align-self: flex-end;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}.icon-img{
+    width: 100%;
+    height: auto;
+    max-width: 20px;   
+}
+    .Aquacard:hover{
+    transition: 2s ease;
+    transform: scale(1.1);
+}
+.aquamarinecard:hover{
+    transition: 2s ease;
+    transform: scale(1.1);
+}
+
+.cardrow{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap:16px
+}
